@@ -1,2 +1,2 @@
-# muntasirrahmanatrik.github.io
+# muntasirrahmanatik.github.io
 Personal website of Muntasir Rahman Atik
